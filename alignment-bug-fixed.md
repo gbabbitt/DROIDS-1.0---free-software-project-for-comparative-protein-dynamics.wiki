@@ -1,0 +1,1 @@
+We fixed a bug that was misaligning more complex sequence comparisons. Also added color options for nonhomologous regions (besides dark gray) so that 'mutations' can be flagged more visibly 
