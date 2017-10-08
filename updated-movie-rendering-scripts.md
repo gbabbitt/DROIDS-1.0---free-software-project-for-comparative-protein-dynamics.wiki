@@ -1,0 +1,1 @@
+I updated the movie rendering scripts and movie player to better emulate microscope effect and to show 'rolling' image as well
